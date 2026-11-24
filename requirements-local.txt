@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+rdkit==2026.3.3
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+tqdm
+torch
+lightning
+tokenizers
